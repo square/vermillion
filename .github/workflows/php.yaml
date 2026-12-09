@@ -15,8 +15,6 @@ jobs:
 
     steps:
     - uses: actions/checkout@v3.7.0
-    - name: Verify actions.lock
-      uses: github/gh-actions-lock@verify/v0.5.1
 
     - name: Validate composer.json and composer.lock
       run: composer validate --strict

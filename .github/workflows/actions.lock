@@ -6,6 +6,8 @@ workflows:
     '.github/workflows/php.yaml':
         - 'actions/cache@v3.5.0'
         - 'actions/checkout@v3.7.0'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v3.7.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/cache@v3.5.0':
